@@ -18,4 +18,17 @@
     height: 50px;
 }
 
-/**/
+/*ボディ全体の設定*/
+body {
+    background-color: blanchedalmond;
+}
+
+/*予定登録画面のレイアウト*/
+h1 {
+    text-align: center;
+    font-size: 40px;
+    /*googleから持ってきたフォントの設定用*/
+    font-family: "Noto Serif JP", serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+}
