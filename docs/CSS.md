@@ -45,3 +45,6 @@
 ## max width: 〇〇;
 〇〇で指定したサイズを最大幅とする
 
+## justify-content: space-evenly;
+両端と要素間の余白が均等になる
+

@@ -11,3 +11,8 @@ buttonタグは名前の通りボタンを配置できる。
 
 inputタグは属性をbuttonにすることでボタンを表示できるようになる。
 <input type ="button" onclick = "location.href = 'URL'"value = "sample">これでURLの先にt部ボタンを生成することができる。
+
+
+# input type = "data"
+時刻入力フォームを作成できる
+
